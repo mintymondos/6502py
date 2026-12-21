@@ -1,11 +1,9 @@
 #!/usr/bin/env python3
 """
-6502py emulator
-
 Memory map
   $0000-$FFFF  64K flat RAM
   ROM image    loaded at ROM_BASE ($8000), reset vector read from $FFFC
-  CON_BASE..   40x25 text console ($6000-$63E7 by default)
+  CON_BASE   40x25 text console ($6000-$63E7 by default)
 
 Usage:  python emu.py [build/boot.bin]
 """
